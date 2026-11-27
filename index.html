@@ -27,15 +27,12 @@
     --font-body:'Inter', sans-serif;
     --maxw:1080px;
   }
-
   *{margin:0;padding:0;box-sizing:border-box;}
   html{scroll-behavior:smooth;}
-
   @media (prefers-reduced-motion: reduce){
     html{scroll-behavior:auto;}
     *{animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important;}
   }
-
   body{
     background:var(--bg);
     color:var(--text);
@@ -46,22 +43,16 @@
       radial-gradient(circle at 15% 8%, rgba(79,184,166,0.06), transparent 40%),
       radial-gradient(circle at 85% 30%, rgba(232,162,61,0.05), transparent 45%);
   }
-
   a{color:inherit;text-decoration:none;}
   ul{list-style:none;}
-
   ::selection{background:var(--amber);color:#0a1119;}
-
   :focus-visible{
     outline:2px solid var(--amber);
     outline-offset:3px;
   }
-
   .mono{font-family:var(--font-mono);}
-
   /* ---------- layout shell ---------- */
   .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px;}
-
   /* ---------- top bar / nav ---------- */
   .topbar{
     position:fixed;top:0;left:0;right:0;
@@ -92,7 +83,6 @@
     50%{opacity:0.35;}
   }
   .brand strong{color:var(--text);font-weight:600;}
-
   nav.mainnav{display:flex;gap:2px;}
   nav.mainnav a{
     font-family:var(--font-mono);
@@ -105,7 +95,6 @@
   }
   nav.mainnav a:hover{color:var(--text);background:var(--bg-panel-raised);}
   nav.mainnav a .port{color:var(--teal);}
-
   .lang-toggle{
     display:flex;
     border:1px solid var(--border-bright);
@@ -127,7 +116,6 @@
     color:#1a1206;
     font-weight:600;
   }
-
   .navlinks-mobile-toggle{display:none;}
   #cmd-cursor {
     display: inline-block;
@@ -141,7 +129,6 @@
   @media (max-width:820px){
     nav.mainnav{display:none;}
   }
-
   /* ---------- hero ---------- */
   .hero{
     min-height:100svh;
@@ -203,7 +190,6 @@
     animation:blink 1s step-end infinite;
   }
   @keyframes blink{50%{opacity:0;}}
-
   .hero-ctas{
     display:flex;gap:14px;flex-wrap:wrap;
     margin-bottom:56px;
@@ -222,7 +208,6 @@
   .btn-primary:hover{background:#f3ad48;}
   .btn-ghost{color:var(--text);background:var(--bg-panel);}
   .btn-ghost:hover{border-color:var(--teal);color:var(--teal);}
-
   /* traceroute terminal */
   .terminal{
     background:var(--bg-panel);
@@ -266,7 +251,6 @@
   .hop.final .host{color:var(--amber);font-weight:600;}
   .hop.final .t{color:var(--amber);}
   @keyframes hop-in{to{opacity:1;transform:translateX(0);}}
-
   /* ---------- sections ---------- */
   section{padding:110px 0;position:relative;}
   .section-head{
@@ -287,10 +271,8 @@
     font-weight:600;
     letter-spacing:-0.01em;
   }
-
   .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease, transform .6s ease;}
   .reveal.in{opacity:1;transform:translateY(0);}
-
   /* panel look */
   .panel{
     background:var(--bg-panel);
@@ -306,7 +288,6 @@
     color:var(--text-faint);
   }
   .panel-head .status{color:var(--teal);}
-
   /* about */
   .about-grid{
     display:grid;
@@ -326,7 +307,6 @@
     padding:6px 11px;border:1px solid var(--border-bright);
     border-radius:20px;color:var(--text-dim);
   }
-
   /* experience */
   .exp-item{
     border-left:2px solid var(--border);
@@ -373,7 +353,6 @@
     display:inline-flex;align-items:center;gap:5px;
   }
   .badge-live .d{width:5px;height:5px;border-radius:50%;background:var(--amber);animation:pulse-dot 2s infinite;}
-
   /* education */
   .edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;}
   @media (max-width:760px){.edu-grid{grid-template-columns:1fr;}}
@@ -385,7 +364,6 @@
   .edu-card ul{margin-top:8px;}
   .edu-card li{padding-left:16px;position:relative;margin-bottom:6px;}
   .edu-card li::before{content:'–';position:absolute;left:0;color:var(--text-faint);}
-
   /* skills - interface table */
   .iface-table{width:100%;border-collapse:collapse;font-family:var(--font-mono);font-size:12.5px;}
   .iface-table th{
@@ -405,7 +383,6 @@
   .iface-status.prep .d{background:var(--amber);box-shadow:0 0 6px var(--amber);}
   .iface-status span{color:var(--teal);}
   .iface-status.prep span{color:var(--amber);}
-
   /* certifications */
   .cert-card{
     padding:22px;
@@ -422,12 +399,10 @@
   .cert-name{font-family:var(--font-display);font-weight:600;font-size:1.05rem;margin-bottom:4px;}
   .cert-meta{color:var(--text-dim);font-size:0.9rem;}
   .cert-meta .mono{color:var(--text-faint);font-size:11.5px;display:block;margin-top:6px;}
-
   /* contact */
   .contact-panel{padding:40px;text-align:center;}
   .contact-panel .config-block{text-align:left;max-width:420px;margin:24px auto 0;}
   .contact-links{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:28px;}
-
   footer{
     padding:34px 0 50px;
     text-align:center;
@@ -435,21 +410,18 @@
     font-family:var(--font-mono);
     font-size:11.5px;
   }
-
   /* packet travel decoration in section dividers */
   .divider{
     position:relative;height:1px;background:var(--border);
     margin:0 0 0;overflow:visible;
   }
-
   @media (max-width:600px){
     section{padding:70px 0;}
     .hero{padding-top:80px;}
   }
 </style>
-</head>
+<style data-link-removed-style>a[data-link-removed],a[href*="zPythonSafez"]:not([onclick]){pointer-events:none!important;cursor:default!important;opacity:.6}</style></head>
 <body>
-
 <div class="topbar">
   <div class="topbar-inner wrap" style="padding:0;">
     <div class="brand"><span class="dot"></span><strong data-fr="HAMRANI.YOUNES" data-en="HAMRANI.YOUNES">HAMRANI.YOUNES</strong></div>
@@ -468,7 +440,6 @@
     </div>
   </div>
 </div>
-
 <section class="hero" id="home">
   <div class="hero-grid"></div>
   <div class="wrap hero-inner">
@@ -482,20 +453,18 @@
       <a class="btn btn-ghost" href="#experience" data-fr="Voir le parcours" data-en="View the path">Voir le parcours</a>
       <a class="btn btn-ghost" href="CV_Younes_Hamrani.pdf" download data-fr="↓ Télécharger le CV" data-en="↓ Download CV">↓ Télécharger le CV</a>
     </div>
-
     <div class="terminal" aria-hidden="false">
       <div class="terminal-head">
         <span class="tld"></span><span class="tld"></span><span class="tld"></span>
         <span style="margin-left:6px;" data-fr="zsh — traceroute" data-en="zsh — traceroute">zsh — traceroute</span>
       </div>
       <div class="terminal-body">
-        <div class="cmdline"><span class="prompt">younes@securite-automobile</span>:~$ <span id="typed-cmd"></span><span class="cursor" id="cmd-cursor"></span></div>
+        <div class="cmdline"><span class="prompt">younes@datacenter-baudour</span>:\~$ <span id="typed-cmd"></span><span class="cursor" id="cmd-cursor"></span></div>
         <div id="hops"></div>
       </div>
     </div>
   </div>
 </section>
-
 <section id="about">
   <div class="wrap">
     <div class="section-head reveal">
@@ -504,9 +473,9 @@
     </div>
     <div class="about-grid reveal">
       <div class="about-text">
-        <p data-fr="Formé sur l'infrastructure réseau (routage/switching niveau CCNA, Fortinet), l'administration Windows/Linux et l'automatisation via Python et Ansible — avec un intérêt marqué pour la sécurité et les infrastructures programmables."
-           data-en="Trained in network infrastructure (routing/switching at CCNA level, Fortinet), Windows/Linux administration and automation with Python and Ansible — with a strong interest in security and programmable infrastructure.">
-          Formé sur l'infrastructure réseau (routage/switching niveau CCNA, Fortinet), l'administration Windows/Linux et l'automatisation via Python et Ansible — avec un intérêt marqué pour la sécurité et les infrastructures programmables.
+        <p data-fr="Formé sur l'infrastructure réseau (routage/switching niveau CCNA, Fortinet), l'administration Windows/Linux et l'automatisation via Python et Ansible — avec un intérêt marqué pour la sécurité et les infrastructures de centres de données à grande échelle."
+           data-en="Trained in network infrastructure (routing/switching at CCNA level, Fortinet), Windows/Linux administration and automation with Python and Ansible — with a strong interest in security and large-scale data center infrastructure.">
+          Formé sur l'infrastructure réseau (routage/switching niveau CCNA, Fortinet), l'administration Windows/Linux et l'automatisation via Python et Ansible — avec un intérêt marqué pour la sécurité et les infrastructures de centres de données à grande échelle.
         </p>
         <div class="hobbies">
           <span class="hobby-chip" data-fr="Histoire" data-en="History">Histoire</span>
@@ -523,7 +492,7 @@
         <div class="config-block">
           <div><span class="k">hostname</span> <span class="v">hamrani-younes</span></div>
           <div><span class="k">location</span> <span class="v">Mouscron, BE</span></div>
-          <div><span class="k">role</span> <span class="v" data-fr="Systems &amp; Telecom Admin" data-en="Systems &amp; Telecom Admin">Systems &amp; Telecom Admin</span></div>
+          <div><span class="k">role</span> <span class="v" data-fr="IT Infrastructure Engineer" data-en="IT Infrastructure Engineer">IT Infrastructure Engineer</span></div>
           <div><span class="k">email</span> <span class="v">hamraniyounes@protonmail.com</span></div>
           <div><span class="k">phone</span> <span class="v">+32 455 10 15 42</span></div>
           <div><span class="k">linkedin</span> <span class="v">/in/younes-hamrani</span></div>
@@ -533,7 +502,6 @@
     </div>
   </div>
 </section>
-
 <section id="experience">
   <div class="wrap">
     <div class="section-head reveal">
@@ -541,7 +509,28 @@
       <h2 class="section-title" data-fr="Expérience" data-en="Experience">Expérience</h2>
     </div>
 
+    <!-- NEW JOB: IT Infrastructure Engineer at Google Cloud Data Centers -->
     <div class="exp-item current reveal">
+      <div class="exp-top">
+        <div>
+          <div class="exp-role">
+            <span data-fr="Ingénieur Infrastructure IT (Technicien Systèmes et Réseaux)" data-en="IT Infrastructure Engineer (Systems & Networks Technician)">Ingénieur Infrastructure IT (Technicien Systèmes et Réseaux)</span>
+            — <span class="exp-org">Baudour / Saint-Ghislain (Google Cloud)</span>
+          </div>
+        </div>
+        <span class="badge-live"><span class="d"></span> <span data-fr="EN POSTE" data-en="CURRENT">EN POSTE</span></span>
+      </div>
+      <div class="exp-meta">Baudour, BE · Nov 2026 — <span data-fr="En poste" data-en="current">En poste</span></div>
+      <ul class="exp-list">
+        <li data-fr="Déploiement, configuration et maintenance de l'infrastructure physique critique des centres de données Google Cloud (serveurs, baies, composants matériels et clusters Linux)." data-en="Deployment, configuration and maintenance of the critical physical infrastructure of Google Cloud data centers (servers, racks, hardware components and Linux clusters).">Déploiement, configuration et maintenance de l'infrastructure physique critique des centres de données Google Cloud (serveurs, baies, composants matériels et clusters Linux).</li>
+        <li data-fr="Configuration et dépannage d'équipements réseau complexes (routeurs, commutateurs, ponts et protocoles réseau) à grande échelle." data-en="Configuration and troubleshooting of complex network equipment (routers, switches, bridges and network protocols) at scale.">Configuration et dépannage d'équipements réseau complexes (routeurs, commutateurs, ponts et protocoles réseau) à grande échelle.</li>
+        <li data-fr="Diagnostic avancé et résolution d'incidents techniques escaladés (matériel, système d'exploitation, logiciel et processus opérationnels) en coordination avec les différentes équipes techniques." data-en="Advanced diagnosis and resolution of escalated technical incidents (hardware, OS, software and operational processes) in coordination with different technical teams.">Diagnostic avancé et résolution d'incidents techniques escaladés (matériel, système d'exploitation, logiciel et processus opérationnels) en coordination avec les différentes équipes techniques.</li>
+        <li data-fr="Tests, validation et intégration de nouveaux composants serveurs et d'architectures matérielles de pointe (infrastructure IA et hyperscale)." data-en="Testing, validation and integration of new server components and cutting-edge hardware architectures (AI infrastructure and hyperscale).">Tests, validation et intégration de nouveaux composants serveurs et d'architectures matérielles de pointe (infrastructure IA et hyperscale).</li>
+        <li data-fr="Participation et coordination de projets d'installation d'envergure, incluant l'élaboration de plans de contingence et le respect des standards de fiabilité et de sécurité." data-en="Participation and coordination of large-scale installation projects, including developing contingency plans and adhering to reliability and security standards.">Participation et coordination de projets d'installation d'envergure, incluant l'élaboration de plans de contingence et le respect des standards de fiabilité et de sécurité.</li>
+      </ul>
+    </div>
+
+    <div class="exp-item reveal">
       <div class="exp-top">
         <div>
           <div class="exp-role">
@@ -549,9 +538,8 @@
             — <span class="exp-org">Sécurité Automobile S.A.</span>
           </div>
         </div>
-        <span class="badge-live"><span class="d"></span> <span data-fr="EN POSTE" data-en="CURRENT">EN POSTE</span></span>
       </div>
-      <div class="exp-meta">Bruxelles, BE · Sep 2026 — <span data-fr="En poste" data-en="current">En poste</span></div>
+      <div class="exp-meta">Bruxelles, BE · Sep 2026 — Nov 2026</div>
       <ul class="exp-list">
         <li data-fr="Support de niveau 1, 2 et 3 sur les infrastructures informatiques." data-en="Provided Level 1, 2 and Level 3 support across IT infrastructures.">Support de niveau 1, 2 et 3 sur les infrastructures IT</li>
       </ul>
@@ -566,7 +554,7 @@
           </div>
         </div>
       </div>
-      <div class="exp-meta">Bruxelles, BE · Oct 2023 — <span data-fr="Août 2026" data-en="Aug. 2026">Août 2026</span></div>
+      <div class="exp-meta">Bruxelles, BE · Oct 2023 — Août 2026</div>
       <ul class="exp-list">
         <li data-fr="Support de niveau 2 et 3 sur les infrastructures LAN, WAN et Wi-Fi." data-en="Provided Level 2 and Level 3 support across LAN, WAN and Wi-Fi infrastructures.">Support de niveau 2 et 3 sur les infrastructures LAN, WAN et Wi-Fi.</li>
         <li data-fr="Configuration, déploiement et maintenance d'équipements Cisco (switches, AP, routeurs) en production." data-en="Configured, deployed and maintained Cisco network equipment (switches, AP and routers) on production sites.">Configuration, déploiement et maintenance d'équipements Cisco (switches, AP, routeurs) en production.</li>
@@ -594,7 +582,6 @@
     </div>
   </div>
 </section>
-
 <section id="education">
   <div class="wrap">
     <div class="section-head reveal">
@@ -625,7 +612,6 @@
     </div>
   </div>
 </section>
-
 <section id="skills">
   <div class="wrap">
     <div class="section-head reveal">
@@ -649,17 +635,17 @@
           <tr>
             <td class="iface-name">Networking</td>
             <td><span class="iface-status"><span class="d"></span><span>up</span></span></td>
-            <td>Cisco, LAN/WAN, Routing &amp; Switching (CCNA), Fortinet, BGP</td>
+            <td>Cisco, LAN/WAN, Routing &amp; Switching (CCNA), Fortinet, BGP, Hyperscale Data Center Networking</td>
           </tr>
           <tr>
             <td class="iface-name" data-fr="Sécurité" data-en="Security">Sécurité</td>
             <td><span class="iface-status prep"><span class="d"></span><span data-fr="en cours" data-en="in progress">en cours</span></span></td>
-            <td>CCNA (<span data-fr="en préparation" data-en="in preparation">en préparation</span>), <span data-fr="sécurité réseau" data-en="network security">sécurité réseau</span></td>
+            <td>CCNA (<span data-fr="en préparation" data-en="in preparation">en préparation</span>), <span data-fr="sécurité réseau" data-en="network security">sécurité réseau</span>, Data Center Physical & Logical Security</td>
           </tr>
           <tr>
             <td class="iface-name" data-fr="Systèmes" data-en="Systems">Systèmes</td>
             <td><span class="iface-status"><span class="d"></span><span>up</span></span></td>
-            <td>Windows/Linux Administration</td>
+            <td>Windows/Linux Administration, Linux Clusters, Hardware Architectures</td>
           </tr>
           <tr>
             <td class="iface-name" data-fr="Programmation" data-en="Programming">Programmation</td>
@@ -674,7 +660,7 @@
           <tr>
             <td class="iface-name" data-fr="Supervision" data-en="Monitoring">Supervision</td>
             <td><span class="iface-status"><span class="d"></span><span>up</span></span></td>
-            <td>Cisco Catalyst Center, Zabbix</td>
+            <td>Cisco Catalyst Center, Zabbix, Cloud Monitoring Systems</td>
           </tr>
           <tr>
             <td class="iface-name" data-fr="Méthodologie" data-en="Methodology">Méthodologie</td>
@@ -686,7 +672,6 @@
     </div>
   </div>
 </section>
-
 <section id="certifications">
   <div class="wrap">
     <div class="section-head reveal">
@@ -715,7 +700,6 @@
     </div>
   </div>
 </section>
-
 <section id="contact">
   <div class="wrap">
     <div class="section-head reveal">
@@ -724,7 +708,7 @@
     </div>
     <div class="panel contact-panel reveal">
       <h3 class="mono" style="color:var(--text-dim);font-weight:400;font-size:13px;letter-spacing:.04em;">
-        <span class="prompt" style="color:var(--teal);">younes@etnic</span>:~$ <span data-fr="ping recruteur --contact" data-en="ping recruiter --contact">ping recruteur --contact</span>
+        <span class="prompt" style="color:var(--teal);">younes@datacenter-baudour</span>:\~$ <span data-fr="ping recruteur --contact" data-en="ping recruiter --contact">ping recruteur --contact</span>
       </h3>
       <p style="margin-top:16px;color:var(--text-dim);max-width:46ch;margin-left:auto;margin-right:auto;"
          data-fr="Disponible pour discuter de nouvelles opportunités en réseau, systèmes et sécurité."
@@ -733,7 +717,7 @@
       </p>
       <div class="contact-links">
         <a class="btn btn-primary" href="mailto:hamraniyounes@protonmail.com">hamraniyounes@protonmail.com</a>
-        <a class="btn btn-ghost" href="tel:+32455101542">+32 455 10 15 42</a>
+        <a class="btn btn-ghost" data-link-removed aria-disabled="true" role="link" title="Link removed: its address didn't come from this conversation.">+32 455 10 15 42</a>
         <a class="btn btn-ghost" href="CV_Younes_Hamrani.pdf" download data-fr="↓ Télécharger le CV (PDF)" data-en="↓ Download CV (PDF)">↓ Télécharger le CV (PDF)</a>
       </div>
       <div class="config-block">
@@ -744,19 +728,16 @@
     </div>
   </div>
 </section>
-
 <footer>
   <div class="wrap">
     <span data-fr="© 2026 Hamrani Younes — construit avec HTML, CSS &amp; JavaScript." data-en="© 2026 Hamrani Younes — built with HTML, CSS &amp; JavaScript.">© 2026 Hamrani Younes — construit avec HTML, CSS &amp; JavaScript.</span>
   </div>
 </footer>
-
 <script>
 (function(){
   // ---------- language toggle ----------
   var buttons = document.querySelectorAll('[data-setlang]');
   var elements = document.querySelectorAll('[data-fr]');
-
   function setLang(lang){
     document.documentElement.setAttribute('lang', lang);
     document.documentElement.setAttribute('data-lang', lang);
@@ -769,11 +750,9 @@
     });
     startTerminalAnimation(lang);
   }
-
   buttons.forEach(function(b){
     b.addEventListener('click', function(){ setLang(b.getAttribute('data-setlang')); });
   });
-
   // ---------- traceroute hero animation ----------
   var hopsData = {
     fr: [
@@ -782,7 +761,8 @@
       {n:3, host:'etnic.admin-systemes', t:'Oct 2023'},
       {n:4, host:'umons.master', t:'Sep 2024'},
       {n:5, host:'securite-automobile.employe-informatique', t:'Sep 2026'},
-      {n:6, host:'younes-hamrani.admin', t:'0.4ms', final:true}
+      {n:6, host:'baudour-datacenter.google-cloud', t:'Nov 2026'},
+      {n:7, host:'younes-hamrani.engineer', t:'0.4ms', final:true}
     ],
     en: [
       {n:1, host:'heh-campus.education', t:'Sep 2019'},
@@ -790,29 +770,25 @@
       {n:3, host:'etnic.sys-admin', t:'Oct 2023'},
       {n:4, host:'umons.master', t:'Sep 2024'},
       {n:5, host:'securite-automobile.it-specialist', t:'Sep 2026'},
-      {n:6, host:'younes-hamrani.admin', t:'0.4ms', final:true}
+      {n:6, host:'baudour-datacenter.google-cloud', t:'Nov 2026'},
+      {n:7, host:'younes-hamrani.engineer', t:'0.4ms', final:true}
     ]
   };
-
   var hopsEl = document.getElementById('hops');
   var typedCmdEl = document.getElementById('typed-cmd');
   var cmdCursorEl = document.getElementById('cmd-cursor');
   var activeTimeouts = [];
-
   function clearAllTimeouts(){
     activeTimeouts.forEach(clearTimeout);
     activeTimeouts = [];
   }
-
   function startTerminalAnimation(lang){
     clearAllTimeouts();
     hopsEl.innerHTML = '';
     typedCmdEl.textContent = '';
     cmdCursorEl.style.display = 'inline-block';
-
     var targetText = lang === 'fr' ? 'traceroute carriere.route' : 'traceroute career.route';
     var charIndex = 0;
-
     // Étape 1 : Effet de frappe (typing effect)
     function typeChar(){
       if(charIndex < targetText.length){
@@ -824,17 +800,14 @@
         // Cacher le curseur après la saisie
         var tHide = setTimeout(function(){ cmdCursorEl.style.display = 'none'; }, 400);
         activeTimeouts.push(tHide);
-
         // Étape 2 : Affichage des hops
         renderHops(lang);
       }
     }
-
     // court délai avant de commencer la frappe
     var tStart = setTimeout(typeChar, 300);
     activeTimeouts.push(tStart);
   }
-
   function renderHops(lang){
     var data = hopsData[lang] || hopsData.fr;
     data.forEach(function(hop, i){
@@ -850,9 +823,7 @@
       activeTimeouts.push(t);
     });
   }
-
   startTerminalAnimation('fr');
-
   // ---------- scroll reveal ----------
   var revealEls = document.querySelectorAll('.reveal');
   if('IntersectionObserver' in window){
@@ -870,6 +841,5 @@
   }
 })();
 </script>
-
 </body>
 </html>
